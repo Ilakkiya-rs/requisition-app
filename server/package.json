@@ -1,0 +1,27 @@
+{
+  "name": "requisition-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "smoke-test": "node scripts/smoke-test.js",
+    "role-test": "node scripts/backend-role-test.js",
+    "seed-users": "node scripts/seed-users.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^6.10.1",
+    "pdfkit": "^0.15.0",
+    "pg": "^8.12.0"
+  }
+}

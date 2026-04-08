@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 222.2 47.4% 11.2%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 47.4% 11.2%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: "Inter", sans-serif;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Inter", sans-serif;
+    background-color: #f8fafc;
+    background-image: url('/bg-logo.png');
+    background-size: 35%;
+    background-position: left 5% center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(to right, rgba(248, 250, 252, 0.4) 0%, rgba(248, 250, 252, 0.85) 100%);
+    z-index: -1;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-xl border border-white/50 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-white/50 backdrop-blur-md border border-white/40 shadow-sm hover:shadow-md hover:bg-white/70 transition-all duration-200;
+  }
+
+  .glass-input {
+    @apply bg-white/80 border-slate-200 focus:border-primary/50 focus:ring-primary/20 placeholder:text-slate-400 text-slate-800 transition-colors;
+  }
+
+  .glass-button {
+    @apply bg-slate-100/50 hover:bg-slate-200/80 border border-slate-200 text-slate-800 backdrop-blur-sm transition-colors active:scale-[0.98];
+  }
+}
